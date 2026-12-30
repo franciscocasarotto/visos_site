@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preços - VISOS</title>
+    <link rel="icon" href="assets/favicon-visos.png">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Questrial&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { heading: ['"Jost"', 'sans-serif'], body: ['"Questrial"', 'sans-serif'] },
+                    colors: { brand: { 50: '#fdf4ff', 100: '#fae8ff', 500: '#a855f7', 700: '#7e22ce', 900: '#55245F' } },
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.3); }
+        body { font-family: 'Questrial', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Jost', sans-serif; }
+    </style>
+</head>
+<body class="text-slate-800 bg-slate-50 antialiased">
+
+    <nav class="fixed w-full z-50 glass border-b border-slate-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-gradient-to-br from-brand-700 to-brand-500 rounded-lg flex items-center justify-center text-white font-bold text-xl font-heading">V</div>
+                    <span class="font-heading font-bold text-xl tracking-tight text-brand-900">VISOS</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="funcionalidades.html" class="text-slate-600 hover:text-brand-700 font-medium transition">Funcionalidades</a>
+                    <a href="precos.html" class="text-brand-700 font-medium transition">Preços</a>
+                    <a href="blog.html" class="text-slate-600 hover:text-brand-700 font-medium transition">Blog</a>
+                    <a href="sobre.html" class="text-slate-600 hover:text-brand-700 font-medium transition">Sobre</a>
+                    <a href="contato.html" class="text-slate-600 hover:text-brand-700 font-medium transition">Contato</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="demo.html" class="bg-brand-900 hover:bg-brand-800 text-white px-5 py-2.5 rounded-full font-heading font-semibold transition shadow-lg">Agendar Demo</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 bg-gradient-to-br from-brand-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl lg:text-6xl font-heading font-bold text-brand-900 mb-6">Planos para cada tamanho de rede</h1>
+            <p class="text-xl text-slate-600 max-w-3xl mx-auto">Escolha o plano ideal para escalar a execução de Visual Merchandising da sua operação.</p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Plano Starter -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:shadow-xl transition duration-300">
+                    <h3 class="text-2xl font-heading font-bold text-slate-900 mb-2">Starter</h3>
+                    <p class="text-slate-600 mb-6">Para redes pequenas começando a digitalizar o VM.</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-heading font-bold text-brand-900">R$ 499</span>
+                        <span class="text-slate-500">/mês</span>
+                    </div>
+                    <a href="demo.html" class="block w-full py-3 px-4 bg-white border border-brand-200 text-brand-700 font-heading font-bold rounded-full text-center hover:bg-brand-50 transition mb-8">Começar agora</a>
+                    <ul class="space-y-3 text-slate-700">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-green-500"></i> Até 10 lojas</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-green-500"></i> Checklists básicos</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-green-500"></i> Biblioteca de CIs</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-green-500"></i> Relatórios mensais</li>
+                    </ul>
+                </div>
+
+                <!-- Plano Professional -->
+                <div class="p-8 rounded-2xl bg-brand-900 text-white border-2 border-brand-500 shadow-2xl transform md:-translate-y-4 relative">
+                    <div class="absolute top-0 right-0 bg-brand-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">MAIS POPULAR</div>
+                    <h3 class="text-2xl font-heading font-bold mb-2">Professional</h3>
+                    <p class="text-brand-100 mb-6">Para redes em crescimento que precisam de IA.</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-heading font-bold">R$ 1.299</span>
+                        <span class="text-brand-200">/mês</span>
+                    </div>
+                    <a href="demo.html" class="block w-full py-3 px-4 bg-white text-brand-900 font-heading font-bold rounded-full text-center hover:bg-brand-50 transition mb-8">Agendar demonstração</a>
+                    <ul class="space-y-3 text-brand-50">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-brand-300"></i> Até 50 lojas</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-brand-300"></i> <strong>IA de Comparação Visual</strong></li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-brand-300"></i> Score automático</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-brand-300"></i> Kanban de tarefas</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-brand-300"></i> Semáforo de performance</li>
+                    </ul>
+                </div>
+
+                <!-- Plano Enterprise -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:shadow-xl transition duration-300">
+                    <h3 class="text-2xl font-heading font-bold text-slate-900 mb-2">Enterprise</h3>
+                    <p class="text-slate-600 mb-6">Para grandes varejistas com operações complexas.</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-heading font-bold text-brand-900">Sob consulta</span>
+                    </div>
+                    <a href="contato.html" class="block w-full py-3 px-4 bg-white border border-brand-200 text-brand-700 font-heading font-bold rounded-full text-center hover:bg-brand-50 transition mb-8">Falar com vendas</a>
+                    <ul class="space-y-3 text-slate-700">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-green-500"></i> Lojas ilimitadas</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-green-500"></i> API de integração</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-green-500"></i> SSO e segurança avançada</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-green-500"></i> Gerente de sucesso dedicado</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-5 h-5 text-green-500"></i> SLA garantido</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-heading font-bold text-brand-900 text-center mb-12">Perguntas Frequentes</h2>
+            <div class="space-y-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Posso mudar de plano a qualquer momento?</h3>
+                    <p class="text-slate-600">Sim! Você pode fazer upgrade ou downgrade do seu plano conforme a necessidade da sua operação, com ajustes proporcionais na fatura.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Como funciona o período de teste?</h3>
+                    <p class="text-slate-600">Oferecemos 14 dias de teste grátis no plano Professional, com acesso total à IA e todas as funcionalidades, sem necessidade de cartão de crédito.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">A IA funciona para qualquer tipo de vitrine?</h3>
+                    <p class="text-slate-600">Sim. Nosso modelo é treinado continuamente com dados de diversos segmentos (moda, eletrônicos, supermercados) e se adapta às CIs específicas da sua marca.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 VISOS. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
